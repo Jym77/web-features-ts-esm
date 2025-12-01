@@ -14,6 +14,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"Web features TS+ESM MNWE@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "Web features TS+ESM MNWE@workspace:."
+  dependencies:
+    "@types/node": "npm:^24.10.0"
+    typescript: "npm:^5.9.3"
+    web-features: "npm:^3.9.3"
+  languageName: unknown
+  linkType: soft
+
 "typescript@npm:^5.9.3":
   version: 5.9.3
   resolution: "typescript@npm:5.9.3"
@@ -40,16 +50,6 @@ __metadata:
   checksum: 10c0/3033e2f2b5c9f1504bdc5934646cb54e37ecaca0f9249c983f7b1fc2e87c6d18399ebb05dc7fd5419e02b2e915f734d872a65da2e3eeed1813951c427d33cc9a
   languageName: node
   linkType: hard
-
-"vitest-mnwe@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "vitest-mnwe@workspace:."
-  dependencies:
-    "@types/node": "npm:^24.10.0"
-    typescript: "npm:^5.9.3"
-    web-features: "npm:^3.9.3"
-  languageName: unknown
-  linkType: soft
 
 "web-features@npm:^3.9.3":
   version: 3.9.3
