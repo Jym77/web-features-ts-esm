@@ -1,8 +1,8 @@
 {
-  "name": "vitest-mnwe",
+  "name": "Web features TS+ESM MNWE",
   "version": "1.0.0",
   "main": "index.js",
-  "repository": "git@github.com:Jym77/vitest-mnwe.git",
+  "repository": "git@github.com/Jym77/web-features-ts-esm",
   "author": "Jean-Yves Moyen <jym@siteimprove.com>",
   "license": "MIT",
   "type": "module",
