@@ -1,0 +1,17 @@
+{
+  "name": "vitest-mnwe",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:Jym77/vitest-mnwe.git",
+  "author": "Jean-Yves Moyen <jym@siteimprove.com>",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "yarn@4.12.0",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "web-features": "^3.9.3"
+  }
+}

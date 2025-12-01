@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
+    "skipLibCheck": false
+  },
+  "files": [
+    "./src/web-features.ts"
+  ]
+}

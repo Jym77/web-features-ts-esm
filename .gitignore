@@ -1,0 +1,16 @@
+node_modules
+
+**/*.tsbuildinfo
+
+**/*.js
+**/*.d.cts
+**/*.d.ts
+**/*.map
+
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
